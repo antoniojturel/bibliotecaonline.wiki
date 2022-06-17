@@ -1,2 +1,2 @@
-Welcome to the bibliotecaonline wiki!
-<img src="https://github.com/antoniojturel/bibliotecaonline/blob/master/assets/icons/apple_logo.png" width="100"/>
+- La pantalla de inicio muestra la conexión
+<img src="https://github.com/antoniojturel/bibliotecaonline/blob/master/assets/wiki/Screenshot_20220617_181708.png" width="100"/>
